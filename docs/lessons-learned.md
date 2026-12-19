@@ -92,7 +92,7 @@ Workstream → Task」的看板，提供即時輸出、檔案與 git 檢視、ag
 
 - **schema 宣告的欄位可能永遠是預設值**：`pane.read` 的 `revision` 兩端恆為 0。依賴某欄位「會變」之前先對真機量；
   能自己算的（內容雜湊）就自己算。
-- **新訂閱會重播整段事件歷史，且可能晚於 snapshot 到達**，投影靜默倒退。任何「snapshot＋事件流」合併都要假設
+- **新訂閱會重播整段事件歷史，且可能晚於 snapshot 到達**，投影靜默倒退（WSL 端 HERDR 0.8.2 實測；Windows 0.9.0 唯讀擷取時沒看到，升版要重測）。任何「snapshot＋事件流」合併都要假設
   事件流會送來比 snapshot 舊的狀態；對策是連線後等沉降再取 snapshot。
 - 外部系統的行為以真機觀察為準，不以 schema 或文件推論；升版後重跑探測（`herdr-client/examples/`）。
 
