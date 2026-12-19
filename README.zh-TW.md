@@ -5,6 +5,9 @@
 
 # AI Agent Cockpit
 
+> **已封存（2026-12-19）**：本專案不再維護，最後版本 v0.1.6。開發心得與踩過的坑見
+> [docs/lessons-learned.md](docs/lessons-learned.md)。
+
 本機執行、對 [HERDR](https://herdr.dev) 唯讀的 AI coding agent 儀表板。
 Cockpit 把 HERDR 的 pane 變成即時的工廠樓層：每個 agent 負責哪條工作流、走到哪個階段、
 哪一個正在等你。

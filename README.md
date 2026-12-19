@@ -5,6 +5,9 @@
 
 # AI Agent Cockpit
 
+> **Archived (2026-12-19).** This project is no longer maintained. The last release is v0.1.6.
+> Lessons learned (in Traditional Chinese) are in [docs/lessons-learned.md](docs/lessons-learned.md).
+
 A local, read-only dashboard for AI coding agents running in [HERDR](https://herdr.dev).
 Cockpit turns HERDR panes into a live factory floor: which workstream each agent drives,
 which stage it reached, and which one is waiting on you.
